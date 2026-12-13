@@ -40,9 +40,6 @@ and category recommendations.
 - Streamlit
 - GitHub
 
-## Team
-TechGirls — 4 Members
-
 ## Dataset
 Pinterest Fashion Dataset
 
