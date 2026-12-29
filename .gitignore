@@ -1,0 +1,46 @@
+# Python / environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Transfer archives and local backups
+app.zip
+model.zip
+ML outputs.zip
+Dashboard 1.zip
+backup-before-github-setup/
+
+# Old locations after the canonical files have been copied to outputs/
+ML outputs/
+model/
+streamlit/
+theme-1.py
+
+# Raw Polyvore source data / image archive
+data/raw/polyvore/images.zip
+data/raw/polyvore/nondisjoint/
+
+# Temporary Office files
+~*.xlsx
+~*.pptx
+~*.twbr
+
+# Local logs / caches
+*.log
+.cache/

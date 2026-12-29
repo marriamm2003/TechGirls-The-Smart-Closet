@@ -1,0 +1,108 @@
+item_id_a,item_a_name,category_a,item_id_b,item_b_name,category_b,item_a_frequency,item_b_frequency,pair_frequency,pair_support_pct,confidence_a_to_b_pct,confidence_b_to_a_pct,lift,pair_support_pct_precise
+144920199,rip curl malibu bucket bag,bags,70357631,burberry shoes accessories black checked,bags,11,11,11,0.02,100.0,100.0,4846.0,0.0206
+197631411,Saint Laurent Paris Black Tribute Sandals,shoes,210250467,jimmy choo lockett shopper,bags,7,6,6,0.01,85.71,100.0,7615.143,0.0113
+109154271,allurez heart shaped diamond promise,jewellery,158673472,we it,scarves,8,6,6,0.01,75.0,100.0,6663.25,0.0113
+144920199,rip curl malibu bucket bag,bags,67164360,love inscribed sterling silver band,jewellery,11,7,6,0.01,54.55,85.71,4153.714,0.0113
+67164360,love inscribed sterling silver band,jewellery,70357631,burberry shoes accessories black checked,bags,7,11,6,0.01,85.71,54.55,4153.714,0.0113
+187281134,fossil pink stone rose gold-tone,jewellery,196382840,karl lagerfeld klassik office tote,bags,7,5,5,0.01,71.43,100.0,7615.143,0.0094
+164336177,Nly Shoes High Heel Chunky Sandal,shoes,194999894,pre-owned chanel caviar timeless compact,bags,8,5,5,0.01,62.5,100.0,6663.25,0.0094
+127816955,berricle sterling silver round cz,jewellery,144920199,rip curl malibu bucket bag,bags,5,11,5,0.01,100.0,45.45,4846.0,0.0094
+127816955,berricle sterling silver round cz,jewellery,70357631,burberry shoes accessories black checked,bags,5,11,5,0.01,100.0,45.45,4846.0,0.0094
+212926860,14k gold hoop earrings 16,jewellery,213578021,espadrilles2,shoes,29,185,5,0.01,17.24,2.7,49.679,0.0094
+211150949,Ephemera Gingham High-Rise Bikini Breifs,all-body,211154664,Ephemera Gingham Bandeau Bikini Top,tops,4,6,4,0.01,100.0,66.67,8884.333,0.0075
+193251677,1969 italia stone penelope satchel,bags,193730287,dee berkley single stone earrings,jewellery,7,4,4,0.01,57.14,100.0,7615.143,0.0075
+193251677,1969 italia stone penelope satchel,bags,194617516,Me Too Cassi Spaghetti Bow Suede Ballet Flats,shoes,7,4,4,0.01,57.14,100.0,7615.143,0.0075
+150970096,rock rose pizza sterling silver,jewellery,161517689,Vans Classic Slip-On ((Late Night) Mars Red/Pizza) Skate Shoes,shoes,4,8,4,0.01,100.0,50.0,6663.25,0.0075
+191579109,Roland Mouret Pencil Skirt,bottoms,193251677,1969 italia stone penelope satchel,bags,6,7,4,0.01,66.67,57.14,5076.762,0.0075
+179280730,preowned antique moonstone gold ring,jewellery,193251677,1969 italia stone penelope satchel,bags,6,7,4,0.01,66.67,57.14,5076.762,0.0075
+120233210,Birkenstock Boho Strappy Camper Sandal,shoes,52675480,crew pearl stud earrings,jewellery,4,11,4,0.01,100.0,36.36,4846.0,0.0075
+200844973,kate spade new york forever,jewellery,207387705,functional night driving lens classic,sunglasses,9,5,4,0.01,44.44,80.0,4738.311,0.0075
+164336177,Nly Shoes High Heel Chunky Sandal,shoes,172005202,Helmut Lang Women's Scuba Mini Skirt,bottoms,8,7,4,0.01,50.0,57.14,3807.571,0.0075
+136215965,Dance Party Pusheen all-over print unisex T-shirt,tops,146686074,marshmallow nap keychain,scarves,7,8,4,0.01,57.14,50.0,3807.571,0.0075
+110367270,pusheen heart stud earrings,jewellery,148173150,Dance Party Pusheen ladies junior skater skirt,bottoms,10,7,4,0.01,40.0,57.14,3046.057,0.0075
+211566499,La sandale Around the Sun,shoes,211898479,I NEED A VACATION [WOMEN'S MUSCLE TANK],tops,23,13,4,0.01,17.39,30.77,713.124,0.0075
+207846408,illesteva palermo round-frame gold-tone acetate,sunglasses,209816002,adidas NEO Baseline Women's Athletic Shoes,shoes,62,27,4,0.01,6.45,14.81,127.374,0.0075
+209759905,Soludos Cactus Platform,shoes,213578021,espadrilles2,shoes,11,185,4,0.01,36.36,2.16,104.778,0.0075
+213578021,espadrilles2,shoes,214409276,owl cut out scalloped crossbody,bags,185,13,4,0.01,2.16,30.77,88.659,0.0075
+162217294,rebecca minkoff gray moto jacket,outerwear,162217385,rebecca minkoff mindy dress,all-body,3,3,3,0.01,100.0,100.0,17768.667,0.0056
+79107019,shelby dress,all-body,82247874,wayfarer folding,sunglasses,3,3,3,0.01,100.0,100.0,17768.667,0.0056
+76074145,tory burch stacked small cross,bags,82247874,wayfarer folding,sunglasses,3,3,3,0.01,100.0,100.0,17768.667,0.0056
+209738241,colors norway-annabellerockz-shoes apus slip-on microfiber,shoes,209738286,colors norway-annabellerockz-tote leather tote bag,bags,3,3,3,0.01,100.0,100.0,17768.667,0.0056
+80658318,Tabitha Simmons black leather Early flat low boots,shoes,82247874,wayfarer folding,sunglasses,3,3,3,0.01,100.0,100.0,17768.667,0.0056
+213933646,Dolce & Gabbana Crystal-Embellished Cashmere Sweater,tops,215029097,isabel marant dancing gold-tone hoop,jewellery,3,3,3,0.01,100.0,100.0,17768.667,0.0056
+76074145,tory burch stacked small cross,bags,80658318,Tabitha Simmons black leather Early flat low boots,shoes,3,3,3,0.01,100.0,100.0,17768.667,0.0056
+79107019,shelby dress,all-body,80658318,Tabitha Simmons black leather Early flat low boots,shoes,3,3,3,0.01,100.0,100.0,17768.667,0.0056
+76074145,tory burch stacked small cross,bags,79107019,shelby dress,all-body,3,3,3,0.01,100.0,100.0,17768.667,0.0056
+186772288,womens john hardy classic chain,jewellery,191176715,michael kors cherry savannah large,bags,3,4,3,0.01,100.0,75.0,13326.5,0.0056
+160276566,dsquared2 bracelet,jewellery,177861472,preowned escada gold tone yellow,jewellery,3,4,3,0.01,100.0,75.0,13326.5,0.0056
+193765649,boohoo abigail baseball cap,hats,195457259,street level black faux leather,bags,3,4,3,0.01,100.0,75.0,13326.5,0.0056
+176283699,SUNDRY Striped Yoga Pants - Heather Grey,bottoms,199848419,Beyond Yoga Vest Behavior Full-Zip Hooded Sweatshirt,tops,4,3,3,0.01,75.0,100.0,13326.5,0.0056
+213640635,metal detail pu leather tote,bags,213640733,vintage faux crystal teardrop tassel,jewellery,3,5,3,0.01,100.0,60.0,10661.2,0.0056
+194999894,pre-owned chanel caviar timeless compact,bags,85728557,adidas originals santiago silicone strap,jewellery,5,3,3,0.01,60.0,100.0,10661.2,0.0056
+175839074,dune aria leather courts,shoes,196382840,karl lagerfeld klassik office tote,bags,3,5,3,0.01,100.0,60.0,10661.2,0.0056
+169024239,winter white ivory oversize slouchy,hats,184953986,fereti leather camouflage military battle,bags,4,4,3,0.01,75.0,75.0,9994.875,0.0056
+161566557,Moschino Logo Print Bustier Top,tops,188889120,MR by Man Repeller Lol If You Think I'm Walking metallic leather platf...,shoes,4,4,3,0.01,75.0,75.0,9994.875,0.0056
+185072914,Jennifer Lopez Women's Classic Stiletto High Heels,shoes,191476568,saint laurent classic sac de,bags,6,3,3,0.01,50.0,100.0,8884.333,0.0056
+185072914,Jennifer Lopez Women's Classic Stiletto High Heels,shoes,193221730,mestige womens 38mm steele crystals,jewellery,6,3,3,0.01,50.0,100.0,8884.333,0.0056
+158673472,we it,scarves,82367402,sterling silver moretz stud earrings,jewellery,6,3,3,0.01,50.0,100.0,8884.333,0.0056
+179280730,preowned antique moonstone gold ring,jewellery,193612668,preowned 1980s chanel long pearl,jewellery,6,3,3,0.01,50.0,100.0,8884.333,0.0056
+200518624,casadei techno blade d%C3%A9collet%C3%A9,shoes,204989137,sonia rykiel maxi shopping le,bags,3,6,3,0.01,100.0,50.0,8884.333,0.0056
+181374140,oasis sleeveless textured jacket navy,outerwear,191579109,Roland Mouret Pencil Skirt,bottoms,3,6,3,0.01,100.0,50.0,8884.333,0.0056
+179252870,knus cuff bracelet,jewellery,179860039,sol ring,jewellery,5,4,3,0.01,60.0,75.0,7995.9,0.0056
+175839074,dune aria leather courts,shoes,187281134,fossil pink stone rose gold-tone,jewellery,3,7,3,0.01,100.0,42.86,7615.143,0.0056
+145786768,hot sox pizza printed trouser,accessories,161517689,Vans Classic Slip-On ((Late Night) Mars Red/Pizza) Skate Shoes,shoes,3,8,3,0.01,100.0,37.5,6663.25,0.0056
+179280730,preowned antique moonstone gold ring,jewellery,194617516,Me Too Cassi Spaghetti Bow Suede Ballet Flats,shoes,6,4,3,0.01,50.0,75.0,6663.25,0.0056
+109154271,allurez heart shaped diamond promise,jewellery,82367402,sterling silver moretz stud earrings,jewellery,8,3,3,0.01,37.5,100.0,6663.25,0.0056
+161517689,Vans Classic Slip-On ((Late Night) Mars Red/Pizza) Skate Shoes,shoes,177307597,pizza print hair bow hot,accessories,8,3,3,0.01,37.5,100.0,6663.25,0.0056
+191579109,Roland Mouret Pencil Skirt,bottoms,193730287,dee berkley single stone earrings,jewellery,6,4,3,0.01,50.0,75.0,6663.25,0.0056
+164336177,Nly Shoes High Heel Chunky Sandal,shoes,85728557,adidas originals santiago silicone strap,jewellery,8,3,3,0.01,37.5,100.0,6663.25,0.0056
+103662674,birkenstock womens arizona soft footbed,shoes,125093678,ray-ban gold round sunglasses rb3447,sunglasses,4,7,3,0.01,75.0,42.86,5711.357,0.0056
+110990985,elsa peretti stacking band ring,jewellery,157595971,cartier tank anglaise small wt100005,jewellery,7,4,3,0.01,42.86,75.0,5711.357,0.0056
+161517689,Vans Classic Slip-On ((Late Night) Mars Red/Pizza) Skate Shoes,shoes,174131929,circus sam edelman canvas pizza,bags,8,4,3,0.01,37.5,75.0,4997.438,0.0056
+161517689,Vans Classic Slip-On ((Late Night) Mars Red/Pizza) Skate Shoes,shoes,172549146,Women 3D Pizza Printed Jogger Sports Red Joggers Pants,bottoms,8,4,3,0.01,37.5,75.0,4997.438,0.0056
+121565013,dezso sara beltran black diamond,jewellery,138392571,judith jack rings things stackable,jewellery,3,11,3,0.01,100.0,27.27,4846.0,0.0056
+125278537,Vintage 90s Levi's Medium Blue Wash High Waisted Rise Cut Offs Cuffed...,bottoms,52675480,crew pearl stud earrings,jewellery,3,11,3,0.01,100.0,27.27,4846.0,0.0056
+209099871,Kawaii Cotton Pastel Tops Tees Peach Pink Balloon Design at Amazon Wom...,tops,210531201,calpak ambeur 20-inch rolling spinner,bags,6,6,3,0.01,50.0,50.0,4442.167,0.0056
+155166704,yoins light orange feather leaf,jewellery,182638836,Yoins Tube Top Plunge Halter Sexy Strappy Crop Top,tops,6,6,3,0.01,50.0,50.0,4442.167,0.0056
+150971444,rock rose pizza sterling silver,jewellery,161517689,Vans Classic Slip-On ((Late Night) Mars Red/Pizza) Skate Shoes,shoes,5,8,3,0.01,60.0,37.5,3997.95,0.0056
+203163114,pre-owned herm like flowers silk,scarves,207387705,functional night driving lens classic,sunglasses,8,5,3,0.01,37.5,60.0,3997.95,0.0056
+212992927,Imagine Vince Camuto Women's Devin Strappy Stiletto Sandals,shoes,213205897,iside slim with strap,bags,9,5,3,0.01,33.33,60.0,3553.733,0.0056
+117767358,RUDE Blue Black Super Skinny Fit Denim Jeans,bottoms,152190933,large retro two tone horned,sunglasses,8,6,3,0.01,37.5,50.0,3331.625,0.0056
+211657178,ray-ban round-frame sunglasses,sunglasses,211737486,kayu pinata leather-trimmed fringed straw,bags,5,10,3,0.01,60.0,30.0,3198.36,0.0056
+205422227,amrita singh black white bead,jewellery,210718419,Shoes Boots,shoes,19,3,3,0.01,15.79,100.0,2805.579,0.0056
+148326476,MADEWELL Sweater Pants,bottoms,151444511,SUNDRY Paris Boy Tee,tops,12,5,3,0.01,25.0,60.0,2665.3,0.0056
+183869980,Tom Ford Mohair and Wool-Blend Sweater,tops,186632675,"Marc Cain Check A-Line Skirt, Sahara",bottoms,13,5,3,0.01,23.08,60.0,2460.277,0.0056
+200844973,kate spade new york forever,jewellery,203163114,pre-owned herm like flowers silk,scarves,9,8,3,0.01,33.33,37.5,2221.083,0.0056
+110367270,pusheen heart stud earrings,jewellery,179853397,pusheen cat backpack,bags,10,8,3,0.01,30.0,37.5,1998.975,0.0056
+207379875,Tory Burch Castaway Mismatched Espadrilles,shoes,211311960,celebrate shop fruit earrings,jewellery,21,4,3,0.01,14.29,75.0,1903.786,0.0056
+200321643,chantecler paillette black bezel cluster,jewellery,200436282,pre-owned diamond black enamel cluster,jewellery,21,4,3,0.01,14.29,75.0,1903.786,0.0056
+140503450,Alexander Wang skinny jeans,bottoms,181752388,Ankle Boots $34.99,shoes,6,15,3,0.01,50.0,20.0,1776.867,0.0056
+212425102,saint laurent monogramme mini quilted,bags,213085030,Ankle Strap Strappy Patent Leather Sandals,shoes,12,9,3,0.01,25.0,33.33,1480.722,0.0056
+204390915,adrianna papell susanna embellished convertible,bags,207721439,"POWDER PINK CALFSKIN LEATHER PUMP, 10 CM",shoes,7,17,3,0.01,42.86,17.65,1343.849,0.0056
+207953944,allurez diamond flower blossom stud,jewellery,210890232,crystal haze bracelet,jewellery,25,5,3,0.01,12.0,60.0,1279.344,0.0056
+196316827,sole society suedette baseball cap,hats,199476522,Joshua Sanders - NY Denim Slip On Sneakers,shoes,9,15,3,0.01,33.33,20.0,1184.578,0.0056
+211653295,marchesa notte floral embroidered high-low,all-body,213432927,alexis bittar crystal encrusted origami,jewellery,10,20,3,0.01,30.0,15.0,799.59,0.0056
+209816002,adidas NEO Baseline Women's Athletic Shoes,shoes,210500077,contrast stripe pu leather backpack,bags,27,8,3,0.01,11.11,37.5,740.361,0.0056
+186450316,Chinti and Parker Chinti and Parker - Intarsia Cashmere Sweater - Red,tops,188855794,steampunk vintage circle round flip,sunglasses,6,38,3,0.01,50.0,7.89,701.395,0.0056
+203781666,loren stewart womens valentine ring,jewellery,204882158,chloe small leather faye bag,bags,11,21,3,0.01,27.27,14.29,692.286,0.0056
+208247155,pink heart earrings studs soft,jewellery,208286964,53mm round artistry crafted thick,sunglasses,6,44,3,0.01,50.0,6.82,605.75,0.0056
+210508785,giselle womens ilaria fringe tassel,bags,212127350,hollow out woven straw hat,hats,16,17,3,0.01,18.75,17.65,587.934,0.0056
+212110830,sunglasses,sunglasses,212394689,korean style high-capacity tassels all-match,bags,38,8,3,0.01,7.89,37.5,526.046,0.0056
+204880057,eugenia kim carmen feather-trim sun,hats,206387110,dolce gabbana embellished cat eye,sunglasses,9,34,3,0.01,33.33,8.82,522.608,0.0056
+200003654,oscar de la renta large,jewellery,201253401,cat fever black enamel european,jewellery,22,14,3,0.01,13.64,21.43,519.214,0.0056
+212926860,14k gold hoop earrings 16,jewellery,213310850,castillna 7pcs gold plated stackable,jewellery,29,11,3,0.01,10.34,27.27,501.31,0.0056
+206849527,Stuart Weitzman,shoes,209793522,Tibi Beige Satin Poplin Cropped Tank,tops,34,10,3,0.01,8.82,30.0,470.347,0.0056
+209203966,natalie jewelry moonstone pendant double,jewellery,210042935,geometric alloy cuff bracelet,jewellery,23,19,3,0.01,13.04,15.79,365.945,0.0056
+212788254,golden plated zircon inserted stud,jewellery,213073046,Giuseppe Zanotti Sophie,shoes,18,26,3,0.01,16.67,11.54,341.705,0.0056
+204675663,Women's Topshop 'Hayden' Super Ripped Boyfriend Jeans,bottoms,209619756,womens so slayin it denim,hats,41,13,3,0.01,7.32,23.08,300.034,0.0056
+204675663,Women's Topshop 'Hayden' Super Ripped Boyfriend Jeans,bottoms,211985499,leather biker jacket saint laurent,outerwear,41,14,3,0.01,7.32,21.43,278.603,0.0056
+207806007,sunny rebel unisex miramar sunglasses,sunglasses,209816002,adidas NEO Baseline Women's Athletic Shoes,shoes,22,27,3,0.01,13.64,11.11,269.222,0.0056
+203843701,nine west womens pastel pink,jewellery,204339875,nakamol beaded flower stud earrings,jewellery,18,34,3,0.01,16.67,8.82,261.304,0.0056
+204698864,Suede lace-up espadrilles,shoes,210428738,eugenia kim bunny sun day,hats,20,41,3,0.01,15.0,7.32,195.022,0.0056
+203492469,balenciaga papier money zip around,bags,205630339,velvet ribbon choker,jewellery,23,42,3,0.01,13.04,7.14,165.547,0.0056
+206849527,Stuart Weitzman,shoes,209092998,chlo%C3%A9 carlina round sunglasses,sunglasses,34,30,3,0.01,8.82,10.0,156.782,0.0056
+204339875,nakamol beaded flower stud earrings,jewellery,204622631,mansur gavriel sun mini leather,bags,34,32,3,0.01,8.82,9.38,146.983,0.0056
+210442324,jade tribe white tasseled basket,bags,211286385,Schutz Elhan Espadrille Wedge Sandal,shoes,31,37,3,0.01,9.68,8.11,139.423,0.0056
+212865575,womens loren hope audrey tassel,jewellery,213578021,espadrilles2,shoes,9,185,3,0.01,33.33,1.62,96.047,0.0056
+204675663,Women's Topshop 'Hayden' Super Ripped Boyfriend Jeans,bottoms,205630339,velvet ribbon choker,jewellery,41,42,3,0.01,7.32,7.14,92.868,0.0056
+212655911,witchery justine sunglasses,sunglasses,213578021,espadrilles2,shoes,24,185,3,0.01,12.5,1.62,36.018,0.0056

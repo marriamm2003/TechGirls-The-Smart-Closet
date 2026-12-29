@@ -1,0 +1,11 @@
+# Large binary and data assets (Git LFS)
+*.npy filter=lfs diff=lfs merge=lfs -text
+*.pkl filter=lfs diff=lfs merge=lfs -text
+*.pbix filter=lfs diff=lfs merge=lfs -text
+*.xlsx filter=lfs diff=lfs merge=lfs -text
+*.parquet filter=lfs diff=lfs merge=lfs -text
+
+# Large app datasets
+/data/processed/staging/items.csv filter=lfs diff=lfs merge=lfs -text
+/data/processed/staging/compatibility_sample_items.csv filter=lfs diff=lfs merge=lfs -text
+"/data/processed/cleaned/csv exports/items_clean.csv" filter=lfs diff=lfs merge=lfs -text

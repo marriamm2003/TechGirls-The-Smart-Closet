@@ -1,0 +1,371 @@
+
+========================================================================
+1. Archive Summary
+========================================================================
+ZIP path                : D:\Mariam\TechGirls-The-Smart-Closet\data\raw\polyvore\images.zip
+ZIP size                : 2,404.3 MB
+Total entries           : 522,116
+Directory entries       : 1
+Image files (by ext.)   : 261,057
+Other files             : 0
+System junk files       : 261,058
+Compressed total        : 2,305.3 MB
+Uncompressed total      : 2,502.3 MB
+Zero-byte image files   : 0
+Repeated entry names    : 0
+
+========================================================================
+2. Archive Structure
+========================================================================
+Image extensions:
+  .jpg     261,057
+Folders containing images (top 15), and their depth:
+  distinct folders: 1
+  depth 1  images  (261,057 images)
+File name patterns (# = run of digits):
+    261,057  images/#.jpg
+Example entries (first 15 and 25 random):
+  images/136491077.jpg
+  images/209825984.jpg
+  images/205588792.jpg
+  images/210821459.jpg
+  images/205891892.jpg
+  images/188062874.jpg
+  images/138974860.jpg
+  images/203490521.jpg
+  images/209438390.jpg
+  images/107910012.jpg
+  images/84071287.jpg
+  images/213942486.jpg
+  images/95749570.jpg
+  images/173207348.jpg
+  images/179485639.jpg
+  images/90004516.jpg
+  images/169686537.jpg
+  images/202978891.jpg
+  images/158759008.jpg
+  images/72797010.jpg
+  images/180489237.jpg
+  images/186723077.jpg
+  images/191849865.jpg
+  images/212729790.jpg
+  images/72483533.jpg
+  images/212481658.jpg
+  images/78952449.jpg
+  images/213683545.jpg
+  images/157021352.jpg
+  images/213505227.jpg
+  images/156487844.jpg
+  images/205234859.jpg
+  images/172329216.jpg
+  images/165205332.jpg
+  images/181635893.jpg
+  images/183922622.jpg
+  images/169443776.jpg
+  images/193481701.jpg
+  images/141985580.jpg
+  images/205231372.jpg
+
+========================================================================
+3. Image Integrity
+========================================================================
+Random sample decoded   : 500 of 261,057 (seed 42)
+Valid                   : 500 (100.00%)
+Corrupted / unreadable  : 0
+Unsupported (non-image extension) files in archive: 0
+width    min 300 | median 300 | max 300
+height   min 300 | median 300 | max 300
+bytes    min 3,361 | median 9,383 | max 24,053
+Formats     : {'JPEG': 500}
+Color modes : {'RGB': 500}
+Shorter side below 224 px (will be upscaled): 0 (0.00%)
+Note: only the random sample was fully decoded; mapped non-empty files are provisional until their use-time decode.
+
+========================================================================
+4. Item ID Mapping Results
+========================================================================
+Mapping rules used:
+    251,008  R1: file name (without extension) = item_id
+Item IDs in metadata              : 251,008
+Item IDs used in outfit splits    : 251,008
+Image files in archive            : 261,057
+Unique image item IDs             : 251,008
+Used item IDs matched             : 251,008
+Used item IDs missing an image    : 0
+Unmatched image file names        : 10,049
+Item IDs with more than one image : 0
+  ...of which contents differ     : 0
+Metadata IDs with an image        : 100.00%
+Used IDs with an image            : 100.00%
+Possible identical images under different item IDs (same size and CRC32):
+  groups 395 | item IDs involved 795 | largest group 3
+  A very large group may be a placeholder picture: open a few to check.
+
+========================================================================
+5. Image Coverage by Split
+========================================================================
+split         item IDs  with image  coverage          complete outfits
+train          204,679     204,679   100.00% 53,306 / 53,306 (100.00%)
+valid           25,132      25,132   100.00%   5,000 / 5,000 (100.00%)
+test            47,854      47,854   100.00% 10,000 / 10,000 (100.00%)
+all            251,008     251,008   100.00% 68,306 / 68,306 (100.00%)
+A complete outfit has an image for every item.
+
+========================================================================
+6. Visual Sample Validation
+========================================================================
+22 mapped items, spread across categories.
+
+item_id           : 154965057
+archive path      : images/154965057.jpg
+planned path      : data/interim/images/154965057.jpg
+url_name          : marni leather belt
+semantic_category : accessories
+category_id       : 52
+size / validity   : 300 x 300 / VALID
+
+item_id           : 161591189
+archive path      : images/161591189.jpg
+planned path      : data/interim/images/161591189.jpg
+url_name          : moschino credit card gold tone
+semantic_category : accessories
+category_id       : 52
+size / validity   : 300 x 300 / VALID
+
+item_id           : 163278854
+archive path      : images/163278854.jpg
+planned path      : data/interim/images/163278854.jpg
+url_name          : dolce gabbana women carretto printed
+semantic_category : all-body
+category_id       : 4
+size / validity   : 300 x 300 / VALID
+
+item_id           : 93501987
+archive path      : images/93501987.jpg
+planned path      : data/interim/images/93501987.jpg
+url_name          : prabal gurung rose print satin
+semantic_category : all-body
+category_id       : 5
+size / validity   : 300 x 300 / VALID
+
+item_id           : 173721366
+archive path      : images/173721366.jpg
+planned path      : data/interim/images/173721366.jpg
+url_name          : saint laurentshopping large textured-leather tote
+semantic_category : bags
+category_id       : 36
+size / validity   : 300 x 300 / VALID
+
+item_id           : 213621611
+archive path      : images/213621611.jpg
+planned path      : data/interim/images/213621611.jpg
+url_name          : shein sheinside plain pvc chain
+semantic_category : bags
+category_id       : 37
+size / validity   : 300 x 300 / VALID
+
+item_id           : 125638285
+archive path      : images/125638285.jpg
+planned path      : data/interim/images/125638285.jpg
+url_name          : missoni patchwork denim-look tweed shorts
+semantic_category : bottoms
+category_id       : 29
+size / validity   : 300 x 300 / VALID
+
+item_id           : 206101736
+archive path      : images/206101736.jpg
+planned path      : data/interim/images/206101736.jpg
+url_name          : thom browne front pleat skirt
+semantic_category : bottoms
+category_id       : 9
+size / validity   : 300 x 300 / VALID
+
+item_id           : 209932451
+archive path      : images/209932451.jpg
+planned path      : data/interim/images/209932451.jpg
+url_name          : kate spade new york oh
+semantic_category : hats
+category_id       : 55
+size / validity   : 300 x 300 / VALID
+
+item_id           : 67834424
+archive path      : images/67834424.jpg
+planned path      : data/interim/images/67834424.jpg
+url_name          : mango wool floppy hat
+semantic_category : hats
+category_id       : 55
+size / validity   : 300 x 300 / VALID
+
+item_id           : 113762736
+archive path      : images/113762736.jpg
+planned path      : data/interim/images/113762736.jpg
+url_name          : matthew williamson womens embellished glitter
+semantic_category : jewellery
+category_id       : 62
+size / validity   : 300 x 300 / VALID
+
+item_id           : 214221221
+archive path      : images/214221221.jpg
+planned path      : data/interim/images/214221221.jpg
+url_name          : eva fehren black gold diamond
+semantic_category : jewellery
+category_id       : 106
+size / validity   : 300 x 300 / VALID
+
+item_id           : 126962213
+archive path      : images/126962213.jpg
+planned path      : data/interim/images/126962213.jpg
+url_name          : yoins quilted jacket in khaki
+semantic_category : outerwear
+category_id       : 25
+size / validity   : 300 x 300 / VALID
+
+item_id           : 150271684
+archive path      : images/150271684.jpg
+planned path      : data/interim/images/150271684.jpg
+url_name          : yoins stitching raglan sleeve jacket
+semantic_category : outerwear
+category_id       : 25
+size / validity   : 300 x 300 / VALID
+
+item_id           : 194178302
+archive path      : images/194178302.jpg
+planned path      : data/interim/images/194178302.jpg
+url_name          : knitted pure color infinity scarf
+semantic_category : scarves
+category_id       : 105
+size / validity   : 300 x 300 / VALID
+
+item_id           : 52970826
+archive path      : images/52970826.jpg
+planned path      : data/interim/images/52970826.jpg
+url_name          : allsaints statement scarf
+semantic_category : scarves
+category_id       : 105
+size / validity   : 300 x 300 / VALID
+
+item_id           : 163507447
+archive path      : images/163507447.jpg
+planned path      : data/interim/images/163507447.jpg
+url_name          : casadei suede fringed sneakers
+semantic_category : shoes
+category_id       : 49
+size / validity   : 300 x 300 / VALID
+
+item_id           : 167793549
+archive path      : images/167793549.jpg
+planned path      : data/interim/images/167793549.jpg
+url_name          : volcom new school sandal
+semantic_category : shoes
+category_id       : 46
+size / validity   : 300 x 300 / VALID
+
+item_id           : 103032768
+archive path      : images/103032768.jpg
+planned path      : data/interim/images/103032768.jpg
+url_name          : super lucia
+semantic_category : sunglasses
+category_id       : 57
+size / validity   : 300 x 300 / VALID
+
+item_id           : 134378635
+archive path      : images/134378635.jpg
+planned path      : data/interim/images/134378635.jpg
+url_name          : super retrosuperfuture terrazzo ganzo clubmaster
+semantic_category : sunglasses
+category_id       : 57
+size / validity   : 300 x 300 / VALID
+
+item_id           : 179485573
+archive path      : images/179485573.jpg
+planned path      : data/interim/images/179485573.jpg
+url_name          : marni open-back two-tone cashmere sweater
+semantic_category : tops
+category_id       : 19
+size / validity   : 300 x 300 / VALID
+
+item_id           : 213322107
+archive path      : images/213322107.jpg
+planned path      : data/interim/images/213322107.jpg
+url_name          : ombre leopard plus size shirt
+semantic_category : tops
+category_id       : 11
+size / validity   : 300 x 300 / VALID
+
+Check by eye that each picture matches its url_name. A file name match alone does not prove it.
+Contact sheet saved: image_contact_sheet.jpg
+
+========================================================================
+7. Missing and Unmatched Images
+========================================================================
+Used item IDs without a usable image: 0 (full list of unmapped IDs in missing_item_ids.txt)
+Missing by semantic category:
+Examples: []
+Unmatched image file names: 10,049
+  images/172343151.jpg
+  images/212080284.jpg
+  images/205229313.jpg
+  images/207250917.jpg
+  images/203409116.jpg
+  images/206859204.jpg
+  images/212062201.jpg
+  images/188613568.jpg
+  images/210554329.jpg
+  images/191097550.jpg
+  images/182637485.jpg
+  images/204626698.jpg
+  images/60080357.jpg
+  images/197493897.jpg
+  images/204097778.jpg
+  images/206101163.jpg
+  images/109275292.jpg
+  images/161475958.jpg
+  images/158426408.jpg
+  images/213128021.jpg
+
+========================================================================
+8. Recommended Extraction Structure
+========================================================================
+data/
+  raw/polyvore/images.zip          original, never modified
+  interim/images/<item_id>.<ext>   only if extraction is needed
+  processed/image_index.csv        item_id -> ZIP member
+  processed/embeddings/            one vector per item_id
+
+Extracting every file needs about 2,502.3 MB;
+extracting one image per used item needs about 2,361.3 MB (plus file system overhead).
+Recommended: keep the ZIP and read images from it through image_index.csv while embedding.
+It uses no extra disk. Extract only the subset that the Streamlit app must display.
+Extracted folders load faster in other tools but hundreds of thousands of small files are
+slow to create, copy and virus-scan on Windows.
+
+========================================================================
+9. Machine Learning Feasibility
+========================================================================
+Images to embed for full coverage: 251,008
+Embedding storage (float32): 512-d CLIP ViT-B/32 = 490.2 MB; 2048-d ResNet-50 = 1,961.0 MB
+Run time depends on your hardware. Time 1,000 images first, then multiply.
+  if you measure  10 images/second: 7.0 hours
+  if you measure 100 images/second: 0.7 hours
+  if you measure 500 images/second: 0.1 hours
+Suggested subset (balanced samples: train 10,000, valid 2,000, test 4,000) needs 68,716 images.
+Fill-in-the-blank items for that subset must be added separately.
+
+Do not train a vision model from scratch: use a pretrained CLIP or ResNet as a fixed encoder,
+then train a small scorer on embeddings + semantic category.
+Label leakage - never use as features: item IDs, outfit IDs, <set_id>_<index> tokens,
+candidate order or file order. In Fill-in-the-Blank, identify the correct answer by set_id,
+then shuffle the candidates. Shuffle compatibility rows (positives come first).
+Nondisjoint split: items (not whole outfit IDs) are shared between splits, so scores
+do not show performance on unseen items. Also check that compatibility negatives cannot be
+spotted by shortcuts such as item popularity.
+
+========================================================================
+10. Final Project Recommendation
+========================================================================
+Usable image coverage of used item IDs: 100.00%  (bad in sample: 0 of 500)
+Scenario A (excellent): go ahead with the visual model. Use the subset first, then scale.
+Compatibility + Fill-in-the-Blank + item-to-item search by image similarity.
+Before deciding, confirm the contact sheet pictures match their names.
+Usage: the dataset README says the authors do not own the image copyright and provide the
+data for research and education only. Do not publish the images in a public app.

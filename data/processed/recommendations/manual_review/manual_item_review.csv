@@ -1,0 +1,43 @@
+﻿item_id,visual_category,review_status,review_reason,metadata_category_id,metadata_semantic_category
+203772103,Scarf / Bandana,keep,Pink printed bandana scarf,105,scarves
+202219492,Scarf / Bandana,keep,Red floral bandana scarf,105,scarves
+127037514,Scarf,keep,Plaid wrap scarf,105,scarves
+181819809,Scarf / Snood,keep,Beige wool blend snood,105,scarves
+203163114,Scarf,keep,Yellow silk scarf,105,scarves
+804713,Keys,exclude,Three physical keys,51,scarves
+195552248,Keychain,exclude,Pom-pom keychain,51,scarves
+99651009,Key / Charm,exclude,Gold key charm,51,scarves
+190939681,Keychain,exclude,Decorative rectangular keychain,51,scarves
+89509611,Car Keys,exclude,Car keys,51,scarves
+129409844,Key / Charm,exclude,Silver key charm,51,scarves
+13478914,Keys,exclude,Collection of keys,51,scarves
+213086137,Keychain,exclude,Decorative keychain,51,scarves
+106420560,Key Charm,exclude,Silver double-key charm,51,scarves
+146686074,Keychain,exclude,Cat-shaped keychain,51,scarves
+151296011,Keychain,exclude,Decorative keychain,51,scarves
+74560223,Keyring,exclude,Metal keyring,51,scarves
+99651012,Key / Charm,exclude,Silver key charm,51,scarves
+174335101,Fur Accessory,exclude,White faux fur ball accessory,51,scarves
+150031314,Logo / Non-product,exclude,Brand logo instead of a product image,105,scarves
+129547144,Logo / Non-product,exclude,ScarfAround brand logo instead of a product,105,scarves
+144136094,Scarf,keep,Light grey cashmere gauze scarf,105,scarves
+153046242,Scarf / Knit,keep,Grey knitted scarf with braided pattern,105,scarves
+189705346,Scarf / Blanket Scarf,keep,Pastel pink blanket scarf with fringes,105,scarves
+191069269,Scarf / Knit,keep,Beige knitted scarf,105,scarves
+192478204,Keychain,exclude,Black fur pom-pom keychain,51,scarves
+124572101,Silk Scarf,keep,Cream silk scarf,105,scarves
+126957832,Plaid Scarf,keep,Beige plaid scarf with fringes,105,scarves
+158673472,Tattoo / Non-product,exclude,Tattoo photograph instead of a scarf product,51,scarves
+161081689,Plaid Blanket Scarf,keep,Multicolor plaid scarf with fringes,105,scarves
+174101720,Flag-print Scarf,keep,Sheer American flag print scarf,105,scarves
+180375794,Keychain,exclude,Burgundy fur keychain,51,scarves
+191069066,Scarf / Snood,keep,Brown knitted infinity scarf,105,scarves
+202219484,Scarf / Bandana,keep,Black floral bandana scarf,105,scarves
+62156881,Magazine Page / Non-product,exclude,Fashion magazine layout instead of a product image,51,scarves
+143077829,Silk Scarf,keep,Orange silk scarf with decorative borders,105,scarves
+150984558,Blanket Scarf,keep,Multicolor checked blanket scarf,105,scarves
+153950951,Chevron Scarf,keep,Dark grey chevron wool scarf,105,scarves
+154583093,Plaid Scarf,keep,Pink and khaki plaid scarf,105,scarves
+157788078,Keychain,exclude,Cream fur keychain,51,scarves
+158056030,Faux Fur Ear Muffs,exclude,"Faux fur ear muffs, not a scarf",51,scarves
+159258378,Scarf,keep,"Oblong scarf, confirmed during candidate inspection",105,scarves

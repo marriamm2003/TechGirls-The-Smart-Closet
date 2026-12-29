@@ -1,0 +1,82 @@
+{
+  "verified": true,
+  "tolerance": 0.001,
+  "n_requested": 600,
+  "best": {
+    "variant": {
+      "ddof": 1,
+      "scope": "all",
+      "cat_col": "semantic_category",
+      "renorm": false
+    },
+    "n_checked": 600,
+    "frac_within_tol": 1.0,
+    "max_abs_diff": 1.0733954791120048e-06,
+    "mean_abs_diff": 4.5403026213966996e-08,
+    "label_agreement": 1.0
+  },
+  "top_candidates": [
+    {
+      "variant": {
+        "ddof": 1,
+        "scope": "all",
+        "cat_col": "semantic_category",
+        "renorm": false
+      },
+      "n_checked": 600,
+      "frac_within_tol": 1.0,
+      "max_abs_diff": 1.0733954791120048e-06,
+      "mean_abs_diff": 4.5403026213966996e-08,
+      "label_agreement": 1.0
+    },
+    {
+      "variant": {
+        "ddof": 1,
+        "scope": "embedded",
+        "cat_col": "semantic_category",
+        "renorm": false
+      },
+      "n_checked": 600,
+      "frac_within_tol": 1.0,
+      "max_abs_diff": 1.0733954791120048e-06,
+      "mean_abs_diff": 4.5403026213966996e-08,
+      "label_agreement": 1.0
+    },
+    {
+      "variant": {
+        "ddof": 1,
+        "scope": "all",
+        "cat_col": "semantic_category",
+        "renorm": true
+      },
+      "n_checked": 600,
+      "frac_within_tol": 1.0,
+      "max_abs_diff": 2.5740038992472236e-06,
+      "mean_abs_diff": 1.5038223850698015e-07,
+      "label_agreement": 1.0
+    },
+    {
+      "variant": {
+        "ddof": 1,
+        "scope": "embedded",
+        "cat_col": "semantic_category",
+        "renorm": true
+      },
+      "n_checked": 600,
+      "frac_within_tol": 1.0,
+      "max_abs_diff": 2.5740038992472236e-06,
+      "mean_abs_diff": 1.5038223850698015e-07,
+      "label_agreement": 1.0
+    }
+  ],
+  "n_features": 1028,
+  "first_columns": [
+    "item_count",
+    "unique_categories",
+    "avg_category_depth",
+    "avg_related_tags",
+    "clip_0_mean",
+    "clip_0_std"
+  ],
+  "seconds": 8.1
+}
