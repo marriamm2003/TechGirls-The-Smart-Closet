@@ -12,6 +12,7 @@ import numpy as np
 import pandas as pd
 import streamlit as st
 from PIL import Image
+from remotezip import RemoteZip, RemoteZipError
 
 import compat
 from theme import PALETTE, inject_css
@@ -39,6 +40,7 @@ SAMPLE_ITEMS_PATH = PROCESSED / "staging" / "compatibility_sample_items.csv"
 CANDIDATES_PATH = PROCESSED / "recommendations" / "final" / "final_recommendation_candidates.csv"
 IMAGE_INDEX_PATH = PROCESSED / "image_audit" / "image_index.csv"
 IMAGES_ZIP_PATH = BASE_DIR / "data" / "raw" / "polyvore" / "images.zip"
+REMOTE_IMAGES_URL = "https://huggingface.co/datasets/Stylique/Polyvore/resolve/main/images.zip"
 PRED_PATH = compat.PRED_PATH
 
 MAX_OUTFIT = 8
@@ -61,8 +63,8 @@ esc = html.escape
 # =========================================================
 @st.cache_resource(show_spinner=False)
 def get_image_map() -> dict:
-    """Return image members only when both the index and local archive exist."""
-    if not IMAGE_INDEX_PATH.exists() or not IMAGES_ZIP_PATH.exists():
+    """Return indexed image members for local or remote image retrieval."""
+    if not IMAGE_INDEX_PATH.exists():
         return {}
     df = pd.read_csv(IMAGE_INDEX_PATH, dtype={"item_id": str})
     df = df.dropna(subset=["item_id", "zip_member"]).drop_duplicates("item_id")
@@ -102,14 +104,20 @@ def get_catalog() -> pd.DataFrame:
 
 @st.cache_resource(show_spinner=False)
 def get_zip_and_lock():
-    return zipfile.ZipFile(IMAGES_ZIP_PATH, "r"), threading.Lock()
+    """Reuse one archive connection and serialize access across sessions."""
+    lock = threading.Lock()
+
+    if IMAGES_ZIP_PATH.exists():
+        archive = zipfile.ZipFile(IMAGES_ZIP_PATH, "r")
+    else:
+        archive = RemoteZip(REMOTE_IMAGES_URL, timeout=60)
+
+    return archive, lock
 
 
 @st.cache_data(max_entries=4000, show_spinner=False)
 def thumb_data_uri(member: str, width: int = 360):
-    """Read ONE image from the optional local zip, shrink it, return a data URI."""
-    if not IMAGES_ZIP_PATH.exists():
-        return None
+    """Read one image from the local or remote archive and return a resized data URI."""
     try:
         archive, lock = get_zip_and_lock()
         with lock:
@@ -119,7 +127,7 @@ def thumb_data_uri(member: str, width: int = 360):
         buf = BytesIO()
         img.save(buf, "JPEG", quality=82)
         return "data:image/jpeg;base64," + base64.b64encode(buf.getvalue()).decode()
-    except (KeyError, OSError, ValueError, zipfile.BadZipFile):
+    except (KeyError, OSError, ValueError, zipfile.BadZipFile, RemoteZipError):
         return None
 
 
@@ -357,7 +365,7 @@ def page_overview():
     k1, k2, k3, k4 = st.columns(4)
     kpi(k1, "Products", f"{len(ITEMS):,}", "In the catalog", PALETTE["pink"])
     kpi(k2, "Categories", ITEMS["semantic_category"].nunique(), "Semantic categories", PALETTE["purple"])
-    kpi(k3, "Product images", f"{int(ITEMS['has_image'].sum()):,}", "Indexed and readable from the archive", PALETTE["lavender"])
+    kpi(k3, "Product images", f"{int(ITEMS['has_image'].sum()):,}", "With indexed image references", PALETTE["lavender"])
     kpi(k4, "Model-ready pieces", f"{int(ITEMS['has_embedding'].sum()):,}", "With CLIP embeddings", PALETTE["coral"])
 
     st.markdown("---")
@@ -608,7 +616,7 @@ def _render_recommendation_explorer():
         })
         st.dataframe(
             overview[["rule", "Pair frequency", "Support (%)", "Confidence (%)", "Lift", "Rule rank"]],
-            use_container_width=True,
+            width="stretch",
             hide_index=True,
         )
 
