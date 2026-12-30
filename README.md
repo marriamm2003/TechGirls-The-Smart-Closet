@@ -1,10 +1,22 @@
 # The Smart Closet — Your Style, Smarter
 
-**TechGirls** · Fashion analytics, recommendation analytics and outfit compatibility
+**TechGirls | Best Project at NTI**
 
-The Smart Closet explores the Polyvore Nondisjoint fashion dataset: how outfits are composed, which categories appear together, and whether a set of items is classified as compatible. It includes data preparation notebooks, SQL analysis, three BI dashboards, a multimodal model with its evaluation outputs, and a Streamlit app.
+Fashion analytics, recommendation analytics, and outfit compatibility — bringing data, machine learning, and interactive experiences together.
 
-## Scope and key results
+The Smart Closet is an end-to-end fashion analytics project built around the **Polyvore Nondisjoint** dataset. It explores how outfits are composed, how fashion categories relate to one another, and whether a combination of fashion items is classified as compatible.
+
+The project brings together data preparation, exploratory analysis, SQL, recommendation analytics, business intelligence dashboards, multimodal machine learning, and an interactive Streamlit application.
+
+**Explore the live application:**  
+[The Smart Closet — Live Demo](https://techgirls-the-smart-closet-jkczk65qwuyxqsmhmyesky.streamlit.app/)
+
+**Explore the source code:**  
+[GitHub Repository](https://github.com/marriamm2003/TechGirls-The-Smart-Closet)
+
+---
+
+## Project Highlights
 
 | Area | Result |
 |---|---:|
@@ -15,23 +27,33 @@ The Smart Closet explores the Polyvore Nondisjoint fashion dataset: how outfits 
 | Directional category association rules | 64 |
 | Recommendation candidates | 1,280 (20 per rule) |
 
-## Recommendation analytics
+## Recommendation Analytics
 
-The workflow finds directional associations between categories and lists candidate items for each rule.
+The recommendation workflow identifies directional associations between fashion categories and generates candidate items for each discovered rule.
 
-- **Support** is how often a category pair occurs.
-- **Confidence** is how often the recommended category appears given the source category.
-- **Lift** compares the observed co-occurrence with what the two categories' separate frequencies would predict.
+It uses three key association metrics:
 
-These measures describe **category-level patterns**. Candidate items are ranked by **item frequency**. The candidates are not personalized recommendations, item-level compatibility predictions or guaranteed outfit matches.
+- **Support:** Measures how frequently a category combination occurs in the dataset.
+- **Confidence:** Measures how often the target category appears when the source category is present.
+- **Lift:** Compares the observed category co-occurrence against what would be expected from the individual category frequencies.
 
-The final exports are in [`data/processed/recommendations/final/`](data/processed/recommendations/final/).
+These metrics describe **category-level association patterns**. Candidate items are ranked by item frequency.
 
-## Compatibility model
+The recommendations are not personalized recommendations, item-level compatibility predictions, or guaranteed outfit matches.
 
-A multimodal MLP classifier that uses CLIP image features and outfit-level metadata.
+The final recommendation exports are available in:
 
-| Metric | Reported result |
+`data/processed/recommendations/final/`
+
+The Streamlit Smart Recommendations page uses `final_recommendation_candidates.csv` as its single source of truth, providing one integrated explorer for all 64 directional rules and their 1,280 candidate records.
+
+## Outfit Compatibility — Machine Learning
+
+The project includes a **Multimodal MLP Classifier** that combines CLIP image features with outfit-level metadata to classify outfit compatibility.
+
+### Model Evaluation
+
+| Metric | Result |
 |---|---:|
 | Accuracy | 76.98% |
 | Precision | 78.93% |
@@ -39,107 +61,166 @@ A multimodal MLP classifier that uses CLIP image features and outfit-level metad
 | F1-score | 76.17% |
 | ROC-AUC | 84.53% |
 
-The reported test set contains 4,000 predictions.
+The reported test evaluation contains 4,000 predictions.
 
-**Split limitation:** in the Nondisjoint split, the same items may appear in the train, validation and test sets. These metrics do not show that the model generalizes to unseen items or outfits.
+**Evaluation limitation:** The Polyvore Nondisjoint split can contain the same items across training, validation, and test sets. Therefore, these results do not establish that the model generalizes to entirely unseen items or outfits.
 
-The trained model and evaluation outputs are included. The full ML Part 2 training notebook or script is not, so model training cannot yet be reproduced from this repository.
+The trained model, feature columns, predictions, and evaluation outputs are included in the repository. However, the complete ML Part 2 training workflow is not included, so end-to-end model training is not currently reproducible from this repository alone.
 
-## Dashboards and app
+## Dashboards & Interactive Application
 
-| Component | Contents | Current status |
+The project includes three business intelligence dashboards and a deployed Streamlit application.
+
+| Component | Focus | Status |
 |---|---|---|
-| Excel — Fashion Landscape (Dashboard 1) | Catalog and outfit overview | Data connections repaired; static checks passed. Not yet refreshed or viewed in Excel Desktop. |
-| Power BI — Outfit Composition & Compatibility (Dashboard 2) | Category pairs, outfit size, compatibility metrics | Repaired and manually tested in Power BI Desktop: data loads, visuals and slicers work after refresh. |
-| Tableau — Smart Recommendations (Dashboard 3) | Category-rule analysis across all rules | Static XML, path and dependency checks passed. Not tested in Tableau Desktop. |
-| Streamlit app | Overview, catalog, recommendations, outfit builder, model page | Launched successfully from this workspace. Not deployed publicly. |
+| **Excel — Fashion Landscape (Dashboard 1)** | Fashion catalog, product distribution, and outfit overview | Data connections repaired and statically checked. Excel Desktop refresh testing remains outstanding. |
+| **Power BI — Outfit Composition & Compatibility (Dashboard 2)** | Outfit composition, category pairs, and compatibility metrics | Refreshed and manually tested in Power BI Desktop. Data loads, visuals, and slicers work. |
+| **Tableau — Smart Recommendations (Dashboard 3)** | Category-level association analysis across all directional rules | Workbook paths and dependencies passed static checks. Tableau Desktop runtime testing remains outstanding. |
+| **Streamlit Application** | Overview, catalog exploration, smart recommendations, outfit builder, and compatibility model | Deployed on Streamlit Community Cloud. Product images and the main application pages have been tested on the live deployment. |
 
-The app's Smart Recommendations page reads `data/processed/recommendations/final/final_recommendation_candidates.csv`.
+### Live Demo
 
-## Repository structure
+[**Launch The Smart Closet Application**](https://techgirls-the-smart-closet-jkczk65qwuyxqsmhmyesky.streamlit.app/)
+
+The application brings the project's analytical outputs together in an interactive experience:
+
+- Explore the fashion catalog and product categories.
+- Discover directional category relationships.
+- Browse ranked recommendation candidates.
+- Build outfits using catalog items.
+- Explore the compatibility model and its evaluation results.
+
+## Product Image Retrieval
+
+The original Polyvore image archive, `data/raw/polyvore/images.zip`, is not stored in this repository.
+
+To keep the application deployable without committing or downloading the full image archive, the Streamlit application supports two image sources:
+
+1. **Local image archive:** Used when the original archive is available locally.
+2. **Remote image archive:** Used automatically when the local archive is unavailable.
+
+The remote image workflow uses HTTP range requests through `RemoteZip` to retrieve individual images from the externally hosted archive, rather than downloading the entire ZIP file.
+
+The archive connection and retrieved thumbnails are cached during the application's runtime to reduce repeated network requests.
+
+The first image-loading session may take longer while the remote archive index is initialized. Subsequent image requests are faster because the connection and retrieved thumbnails are reused.
+
+This approach allows the deployed application to display product images without requiring `images.zip` to be uploaded to GitHub or included in the deployment environment.
+
+## Repository Structure
 
 ```text
 .
-├── app.py, compat.py, theme.py   # Streamlit app
-├── .streamlit/                   # app theme and server settings
-├── data/processed/               # staging, cleaned, audit, evaluation, recommendations
-├── models/                       # trained model and feature columns
-├── outputs/                      # predictions, verification report, CLIP embeddings
-├── notebooks/  sql/  scripts/    # analysis workflow and image audit
-├── dashboards/                   # Excel, Power BI, Tableau
-└── reports/                      # reports, presentation, demo video
-```
+├── app.py, compat.py, theme.py   # Streamlit application
+├── .streamlit/                   # Streamlit configuration
+├── data/
+│   └── processed/                # Staging, cleaned, audit, evaluation, recommendations
+├── models/                       # Trained model and feature columns
+├── outputs/                      # Predictions, verification report, CLIP embeddings
+├── notebooks/                    # Data preparation and analysis notebooks
+├── sql/                          # SQL analysis and queries
+├── scripts/                      # Utility and image-audit scripts
+├── dashboards/                   # Excel, Power BI, and Tableau dashboards
+└── reports/                      # Reports, presentation, and demo video
 
-See [REPOSITORY_STRUCTURE.md](REPOSITORY_STRUCTURE.md) for the file-level reference and [data/README.md](data/README.md) for the data.
 
-## Clone with Git LFS
+For a detailed file-level overview, see REPOSITORY_STRUCTURE.md.
 
-Large files are stored with [Git LFS](https://git-lfs.com). Install it before cloning; otherwise those files arrive as small pointer files and will not open.
+For information about the project's datasets and processed data, see data/README.md.
+Clone the Repository
+Large files are managed using Git LFS.
 
-```bash
+Install Git LFS before cloning so that large files are retrieved as their actual contents instead of small pointer files.
 git lfs install
-git clone <repository-url>
-cd <repository-folder>
+
+git clone https://github.com/marriamm2003/TechGirls-The-Smart-Closet.git
+
+cd TechGirls-The-Smart-Closet
+
 git lfs pull
-```
 
-## Run the Streamlit app
 
-Tested with Python 3.13.17. From the repository root, in Windows PowerShell:
+Run the Streamlit Application Locally
+The application was tested with Python 3.13.17.
 
-```powershell
+From the repository root, open Windows PowerShell:
 python -m venv .venv
+
 .\.venv\Scripts\Activate.ps1
+
 python -m pip install -r requirements.txt
+
 python -m streamlit run app.py
-```
 
-For the notebooks, also install `requirements-analytics.txt`. Versions are pinned. `pip check` passed in the tested environment; a fresh clean-environment installation has not been tested.
 
-Live compatibility scoring is enabled only when `outputs/compat_verification.json` reports a successful check. To run the check again (this overwrites that file):
+For the notebooks and additional analytics tools, install:
+python -m pip install -r requirements-analytics.txt
 
-```powershell
+
+Package versions are pinned in the requirements files.
+
+pip check passed in the development environment. A fresh installation in a separate clean environment has not yet been independently verified.
+Compatibility Verification
+Live compatibility scoring is enabled only when outputs/compat_verification.json reports a successful verification.
+
+To run the verification again:
 python compat.py --verify
-```
 
-## Data requirements
 
-`data/processed/staging/items.csv` is required to start the app. Other app features use further processed files and model outputs, listed in [data/README.md](data/README.md).
+This command overwrites the existing verification output file.
+Data Requirements
+The Streamlit application requires:
 
-The original image archive, `data/raw/polyvore/images.zip`, is not in the repository. **The app runs without it, but product thumbnails are unavailable.** If you are authorized to use the archive, place it at that path.
+data/processed/staging/items.csv
 
-## Dashboard portability
+Other application features depend on additional processed datasets, model outputs, and evaluation files documented in data/README.md.
 
-**Excel and Power BI: set your own `ProjectRoot` before refreshing.** It is a Power Query parameter holding the full path of your clone, for example `C:\Projects\The-Smart-Closet`.
+The original image archive is optional. When it is absent, the application uses the remote image retrieval workflow described above. Remote thumbnails therefore depend on an active internet connection and the availability of the external image archive.
+Dashboard Portability
+Excel and Power BI
+Both dashboards use a Power Query parameter named ProjectRoot.
 
-- **Excel:** Data > Queries & Connections > `ProjectRoot`. Then run Refresh All, and run it a second time so the Data Model and PivotTables pick up the new data.
-- **Power BI Desktop:** Transform data > Edit parameters > `ProjectRoot`, apply, then refresh.
+Before refreshing a dashboard on another computer, set ProjectRoot to the full path of your local repository clone.
 
-**Tableau:** two versions are in `dashboards/Smart_Recommendations Dashboard/workbook/`.
+For example:
 
-- `.twbx` (recommended for opening and sharing) packages the images and a snapshot of its CSV data. Rebuild it if the source CSVs change.
-- `.twb` is the editable workbook. Tableau Desktop may ask you to reconnect the CSVs.
+C:\Projects\The-Smart-Closet
 
-## Known limitations and outstanding work
+Excel — Dashboard 1
+1. Open Data → Queries & Connections.
+2. Locate the ProjectRoot parameter.
+3. Set it to your repository path.
+4. Run Refresh All.
+5. Run Refresh All a second time so the Data Model and PivotTables can pick up the refreshed data.
+Power BI Desktop — Dashboard 2
+1. Open Transform data.
+2. Select Edit parameters.
+3. Update ProjectRoot.
+4. Apply the changes.
+5. Refresh the report.
+Tableau — Dashboard 3
+Two workbook versions are available in:
 
-- The full ML Part 2 training workflow is missing.
-- Notebook 4 and `test.ipynb` are kept as currently supplied, pending an updated version. Their completeness and portability are not verified.
-- Excel Desktop and Tableau Desktop testing are outstanding.
-- Public deployment, and the final behaviour for the optional image archive, are deferred.
-- A clean-environment installation, the Git LFS upload and LFS storage quota have not been tested.
-- No license file is included.
+dashboards/Smart_Recommendations Dashboard/workbook/
+- .twbx — Recommended for opening and sharing. It packages the workbook assets and a snapshot of its CSV data. Rebuild the package if the source CSV files change.
+- .twb — The editable workbook. Tableau Desktop may ask you to reconnect the CSV files.
+Known Limitations & Future Work
+- The complete ML Part 2 training workflow is not included. The trained model and evaluation outputs are provided.
+- Notebook 4 and test.ipynb are retained as currently supplied, pending an updated version. Their completeness and portability have not been fully verified.
+- Excel Desktop refresh testing and Tableau Desktop runtime testing remain outstanding.
+- A fresh clean-environment installation has not yet been independently verified.
+- The remote image retrieval workflow depends on external archive availability and internet connectivity. Initial image loading can be slower while the archive index is initialized.
+- The repository does not currently include a LICENSE file.
+Team
+The Smart Closet was developed collaboratively by the TechGirls team.
+Member	Responsibilities
+Mariam Hegazy	Database structure, SQL queries, recommendation analytics, Tableau Smart Recommendations dashboard, and project integration
+Gehad	Python data cleaning and EDA, Notebook 2, and Python notebook report
+Rawda	Machine learning model, Streamlit application, CLIP embeddings, and ML data preparation
+Mariam Alaa	Descriptive and diagnostic dashboards
+Dataset & Acknowledgment
+The Smart Closet was developed using the Polyvore Nondisjoint fashion dataset to explore fashion data, outfit composition, category relationships, and compatibility prediction.
 
-## Team
+The project acknowledges the original dataset and the work behind making it available for research and educational analysis.
 
-| Member | Responsibilities |
-|---|---|
-| Mariam Hegazy | Database structure, SQL queries, recommendation analytics, Tableau Smart Recommendations dashboard, project integration |
-| Gehad | Python data cleaning and EDA, Notebook 2, Python notebook report |
-| Rawda | ML model, Streamlit application, CLIP embeddings, ML data preparation |
-| Mariam Alaa | Descriptive and diagnostic dashboards |
-
-## Dataset and third-party content
-
-> **Citation placeholder:** add the exact citation and acknowledgment for the Polyvore Nondisjoint dataset.
-
-Public redistribution of third-party imagery and dataset-derived assets (including contact sheets and images embedded in notebooks or dashboards) remains subject to the applicable dataset terms and permissions.
+The original dataset and associated fashion images remain third-party content. The project does not claim ownership of these materials; their original creators and respective rights holders retain ownership.
