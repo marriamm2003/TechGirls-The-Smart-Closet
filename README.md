@@ -11,7 +11,7 @@ The project integrates data preparation, exploratory data analysis, SQL, recomme
 
 ## Explore The Smart Closet
 
-🌐 **Live Application:** [Try The Smart Closet](https://techgirls-the-smart-closet-jkczk65qwuyxqsmhmyesky.streamlit.app/)
+🌐 **Live Application:** [Try The Smart Closet](https://techgirls-the-smart-closet-your-ai-fashion-app.streamlit.app/)
 
 💻 **GitHub Repository:** [Explore the Source Code](https://github.com/marriamm2003/TechGirls-The-Smart-Closet)
 
